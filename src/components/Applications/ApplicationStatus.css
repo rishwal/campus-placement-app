@@ -1,0 +1,80 @@
+/* src/components/Applications/ApplicationStatus.css */
+.application-status {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  border-left: 4px solid #007bff;
+  transition: transform 0.3s ease;
+}
+
+.application-status:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.application-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.application-header h4 {
+  color: #2c3e50;
+  margin: 0;
+  flex: 1;
+}
+
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: white;
+  text-transform: capitalize;
+}
+
+.application-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.company {
+  font-weight: 600;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.applied-date {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.interview-info {
+  background: #e7f3ff;
+  padding: 0.75rem;
+  border-radius: 6px;
+  border-left: 3px solid #007bff;
+  margin-top: 1rem;
+}
+
+.interview-info strong {
+  color: #007bff;
+}
+
+@media (max-width: 768px) {
+  .application-header {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .application-details {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
